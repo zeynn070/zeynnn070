@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore the seasonal menu at Juniper & Stone, from small plates to house-made desserts.">
+    <title>Menu | Juniper &amp; Stone</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --ink: #26352c;
+        --muted: #737b70;
+        --cream: #f8f6f0;
+        --olive: #65744d;
+        --line: #e8e5dc;
+      }
+
+      body {
+        background: var(--cream);
+        color: var(--ink);
+        font-family: "DM Sans", sans-serif;
+      }
+
+      h1, h2, h3, .brand {
+        font-family: "Playfair Display", Georgia, serif;
+      }
+
+      .navbar {
+        background: rgba(248, 246, 240, .96);
+      }
+
+      .brand {
+        color: var(--ink);
+        font-size: 1.35rem;
+        font-weight: 700;
+        letter-spacing: -.04em;
+      }
+
+      .nav-link {
+        color: var(--muted);
+        font-size: .9rem;
+      }
+
+      .nav-link:hover, .nav-link:focus {
+        color: var(--olive);
+      }
+
+      .hero {
+        min-height: 430px;
+        display: flex;
+        align-items: center;
+        background:
+          linear-gradient(90deg, rgba(24, 34, 27, .78), rgba(24, 34, 27, .2)),
+          url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2000&q=85") center 52% / cover;
+        color: white;
+      }
+
+      .eyebrow {
+        color: #b7c49b;
+        font-size: .75rem;
+        font-weight: 700;
+        letter-spacing: .2em;
+        text-transform: uppercase;
+      }
+
+      .hero h1 {
+        max-width: 650px;
+        font-size: clamp(3rem, 7vw, 5.5rem);
+        line-height: 1.02;
+        letter-spacing: -.045em;
+      }
+
+      .hero p {
+        max-width: 480px;
+        color: rgba(255,255,255,.82);
+        font-size: 1.05rem;
+      }
+
+      .menu-section {
+        padding: 5rem 0;
+      }
+
+      .section-heading {
+        margin-bottom: .6rem;
+        font-size: clamp(2.2rem, 4vw, 3.2rem);
+        letter-spacing: -.04em;
+      }
+
+      .section-note {
+        color: var(--muted);
+      }
+
+      .menu-category {
+        margin-top: 3.5rem;
+      }
+
+      .category-title {
+        margin-bottom: 1.4rem;
+        color: var(--olive);
+        font-family: "DM Sans", sans-serif;
+        font-size: .78rem;
+        font-weight: 700;
+        letter-spacing: .17em;
+        text-transform: uppercase;
+      }
+
+      .menu-item {
+        height: 100%;
+        padding: 1.35rem 0;
+        border-top: 1px solid var(--line);
+      }
+
+      .item-heading {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .item-heading h3 {
+        margin: 0;
+        font-size: 1.27rem;
+        font-weight: 600;
+      }
+
+      .price {
+        flex: 0 0 auto;
+        color: var(--olive);
+        font-size: .98rem;
+        font-weight: 700;
+      }
+
+      .item-description {
+        max-width: 460px;
+        margin: .55rem 0 0;
+        color: var(--muted);
+        font-size: .92rem;
+        line-height: 1.65;
+      }
+
+      .menu-callout {
+        margin-top: 4rem;
+        padding: 1.5rem 1.75rem;
+        border-left: 3px solid var(--olive);
+        background: #efeee6;
+        color: var(--muted);
+        font-size: .9rem;
+      }
+
+      .menu-callout strong {
+        color: var(--ink);
+      }
+
+      footer {
+        padding: 2rem 0;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: .85rem;
+      }
+
+      @media (max-width: 575.98px) {
+        .hero { min-height: 390px; }
+        .menu-section { padding: 3.5rem 0; }
+        .menu-category { margin-top: 2.5rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-sm sticky-top border-bottom">
+      <div class="container py-2">
+        <a class="navbar-brand brand" href="#home">Juniper <span class="text-secondary">&amp;</span> Stone</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto gap-sm-3">
+            <li class="nav-item"><a class="nav-link" href="#starters">Starters</a></li>
+            <li class="nav-item"><a class="nav-link" href="#mains">Mains</a></li>
+            <li class="nav-item"><a class="nav-link" href="#desserts">Desserts</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero" id="home">
+      <div class="container py-5">
+        <span class="eyebrow">Good food, thoughtfully made</span>
+        <h1 class="my-3">A little taste of the season.</h1>
+        <p class="mb-0">Fresh ingredients, familiar comforts, and a table worth lingering around. Take a look at what's cooking.</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="menu-section">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-8">
+              <span class="eyebrow" style="color: var(--olive)">Made with care</span>
+              <h2 class="section-heading mt-2">Our menu</h2>
+              <p class="section-note mb-0">Seasonal favorites, prepared fresh every day.</p>
+            </div>
+          </div>
+
+          <section class="menu-category" id="starters" aria-labelledby="starters-title">
+            <h2 class="category-title" id="starters-title">To begin</h2>
+            <div class="row gx-lg-5">
+              <div class="col-md-6">
+                <article class="menu-item">
+                  <div class="item-heading"><h3>Whipped Ricotta</h3><span class="price">$12</span></div>
+                  <p class="item-description">Local honey, roasted grapes, toasted sourdough, and fresh thyme.</p>
+                </article>
+              </div>
+              <div class="col-md-6">
+                <article class="menu-item">
+                  <div class="item-heading"><h3>Roasted Tomato Soup</h3><span class="price">$10</span></div>
+                  <p class="item-description">Slow-roasted tomatoes, basil oil, and a warm, crusty baguette.</p>
+                </article>
+              </div>
+              <div class="col-md-6">
+                <article class="menu-item">
+                  <div class="item-heading"><h3>Crispy Artichokes</h3><span class="price">$14</span></div>
+                  <p class="item-description">Golden artichoke hearts, lemon aioli, shaved parmesan, and parsley.</p>
+                </article>
+              </div>
+              <div class="col-md-6">
+                <article class="menu-item">
+                  <div class="item-heading"><h3>Little Gem Salad</h3><span class="price">$13</span></div>
+                  <p class="item-description">Crunchy greens, green goddess dressing, radish, and herbed breadcrumbs.</p>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <section class="menu-category" id="mains" aria-labelledby="mains-title">
+            <h2 class="category-title" id="mains-title">From the kitchen</h2>
+            <div class="row gx-lg-5">
+              <div class="col-md-6">
+                <article class="menu-item">
+                  <div class="item-heading"><h3>Wild Mushroom Tagliatelle</h3><span class="price">$24</span></div>
+                  <p class="item-description">House-made pasta, seasonal mushrooms, brown butter, and aged parmesan.</p>
+                </article>
+              </div>
+              <div class="col-md-6">
+                <article class="menu-item">
+                  <div class="item-heading"><h3>Seared Salmon</h3><span class="price">$29</span></div>
+                  <p class="item-description">Crisp-skinned salmon, lemon-dill yogurt, crispy potatoes, and market greens.</p>
+                </article>
+              </div>
+              <div class="col-md-6">
+                <article class="menu-item">
+                  <div class="item-heading"><h3>Herb-Roasted Chicken</h3><span class="price">$27</span></div>
+                  <p class="item-description">Half chicken, creamy polenta, charred lemon, and pan jus.</p>
+                </article>
+              </div>
+              <div class="col-md-6">
+                <article class="menu-item">
+                  <div class="item-heading"><h3>Garden Grain Bowl</h3><span class="price">$21</span></div>
+                  <p class="item-description">Warm farro, roasted seasonal vegetables, whipped feta, and toasted seeds.</p>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <section class="menu-category" id="desserts" aria-labelledby="desserts-title">
+            <h2 class="category-title" id="desserts-title">Something sweet</h2>
+            <div class="row gx-lg-5">
+              <div class="col-md-6">
+                <article class="menu-item">
+                  <div class="item-heading"><h3>Olive Oil Cake</h3><span class="price">$11</span></div>
+                  <p class="item-description">Citrus-scented cake, vanilla cream, and whatever berries are in season.</p>
+                </article>
+              </div>
+              <div class="col-md-6">
+                <article class="menu-item">
+                  <div class="item-heading"><h3>Dark Chocolate Pot de Crème</h3><span class="price">$12</span></div>
+                  <p class="item-description">Silky dark chocolate, flaky sea salt, and lightly whipped cream.</p>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <aside class="menu-callout">
+            <strong>A note from our kitchen</strong><br>
+            Please let your server know about allergies or dietary needs. We’re happy to help you find something delicious.
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+        <span>Juniper &amp; Stone · Seasonal kitchen</span>
+        <span>Good food is better shared.</span>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
