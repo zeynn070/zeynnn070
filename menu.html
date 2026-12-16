@@ -24,6 +24,10 @@
         font-family: "DM Sans", sans-serif;
       }
 
+      .menu-category {
+        scroll-margin-top: 6rem;
+      }
+
       h1, h2, h3, .brand {
         font-family: "Playfair Display", Georgia, serif;
       }
@@ -162,9 +166,62 @@
       }
 
       @media (max-width: 575.98px) {
-        .hero { min-height: 390px; }
-        .menu-section { padding: 3.5rem 0; }
-        .menu-category { margin-top: 2.5rem; }
+        .hero {
+          min-height: 360px;
+          background-position: 58% center;
+        }
+
+        .hero h1 {
+          font-size: clamp(2.6rem, 10vw, 3.5rem);
+        }
+
+        .hero p {
+          font-size: .98rem;
+        }
+
+        .menu-section {
+          padding: 3rem 0;
+        }
+
+        .menu-category {
+          margin-top: 2.25rem;
+        }
+
+        .category-title {
+          margin-bottom: 1rem;
+        }
+
+        .menu-item {
+          padding: 1.1rem 0;
+        }
+
+        .item-heading {
+          gap: .6rem;
+        }
+
+        .item-heading h3 {
+          font-size: 1.15rem;
+          overflow-wrap: anywhere;
+        }
+
+        .item-description {
+          font-size: .9rem;
+        }
+
+        .menu-callout {
+          margin-top: 2.5rem;
+          padding: 1.25rem;
+        }
+      }
+
+      @media (max-width: 359.98px) {
+        .brand {
+          font-size: 1.15rem;
+        }
+
+        .hero h1 {
+          font-size: 2.45rem;
+        }
       }
     </style>
   </head>
